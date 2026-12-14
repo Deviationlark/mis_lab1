@@ -1,17 +1,10 @@
-# untitled
+# Lab1
 
-A new Flutter project.
+MIS prva laboratoriska
 
-## Getting Started
+# Sliki
 
-This project is a starting point for a Flutter application.
+<img width="398" height="866" alt="image" src="https://github.com/user-attachments/assets/2d5bbf65-fdbd-4b74-a858-b4665a2dfb14" />
+<img width="400" height="863" alt="image" src="https://github.com/user-attachments/assets/adb26104-d1ab-4e21-abf5-ccccc79b1880" />
+<img width="251" height="216" alt="image" src="https://github.com/user-attachments/assets/8eec6276-93cc-418c-a25c-42417373d843" />
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
